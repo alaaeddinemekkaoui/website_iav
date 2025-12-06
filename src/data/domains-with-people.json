@@ -1,0 +1,88 @@
+{
+  "domains": [
+    {
+      "id": 1,
+      "title": "Agronomy & Crop Sciences",
+      "icon": "fas fa-leaf",
+      "description": "Advanced research and training in sustainable crop production, soil management, and agricultural innovation. Our department leads in developing cutting-edge techniques for maximizing crop yields while minimizing environmental impact. We focus on precision agriculture, organic farming methods, and climate-smart agricultural practices that prepare students for the future of farming.",
+      "programs": [
+        "Crop Production Systems",
+        "Soil and Water Management",
+        "Organic Farming",
+        "Precision Agriculture"
+      ],
+      "color": "#2d7a2d",
+      "image": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&h=600&fit=crop"
+    },
+    {
+      "id": 2,
+      "title": "Veterinary Medicine",
+      "icon": "fas fa-heartbeat",
+      "description": "Comprehensive veterinary education and research for animal health, welfare, and food security. Our school equips veterinarians with the skills to address emerging diseases, improve animal productivity, and ensure food safety standards. We emphasize both preventive medicine and clinical practice in modern veterinary facilities.",
+      "programs": [
+        "Clinical Veterinary Medicine",
+        "Animal Epidemiology",
+        "Veterinary Public Health",
+        "Animal Nutrition"
+      ],
+      "color": "#1e5a8e",
+      "image": "https://images.unsplash.com/photo-1587300411107-d310367c1d00?w=800&h=600&fit=crop"
+    },
+    {
+      "id": 3,
+      "title": "Environmental Sciences",
+      "icon": "fas fa-tree",
+      "description": "Environmental management, conservation, and sustainable resource utilization for future generations. This department pioneers research in ecosystem restoration, climate change adaptation, and biodiversity conservation. Students learn to balance development with environmental protection through integrated resource management approaches.",
+      "programs": [
+        "Environmental Management",
+        "Forest Conservation",
+        "Climate Change Adaptation",
+        "Biodiversity Protection"
+      ],
+      "color": "#16a34a",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop"
+    },
+    {
+      "id": 4,
+      "title": "Food Science & Technology",
+      "icon": "fas fa-flask",
+      "description": "Innovation in food processing, safety, and quality assurance for sustainable food systems. Our department develops advanced technologies for food preservation, transformation, and safety management. We train professionals to ensure that agricultural products reach consumers with maximum nutritional value and safety standards.",
+      "programs": [
+        "Food Processing Technology",
+        "Food Safety Management",
+        "Nutrition Science",
+        "Post-Harvest Technology"
+      ],
+      "color": "#dc2626",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop"
+    },
+    {
+      "id": 5,
+      "title": "Agricultural Economics",
+      "icon": "fas fa-chart-line",
+      "description": "Economic analysis and policy research for rural development and agricultural sustainability. This department analyzes market trends, agricultural policies, and rural development strategies. Our research directly informs government policies and helps agricultural businesses optimize their operations for profitability and sustainability.",
+      "programs": [
+        "Agricultural Policy",
+        "Rural Development Economics",
+        "Agribusiness Management",
+        "Market Analysis"
+      ],
+      "color": "#7c3aed",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
+    },
+    {
+      "id": 6,
+      "title": "Research & Innovation",
+      "icon": "fas fa-microscope",
+      "description": "Cutting-edge research and innovation addressing global agricultural and environmental challenges. Our research institute collaborates with international partners to develop solutions for food security, climate resilience, and sustainable agriculture. We bridge the gap between academic discovery and practical application through innovation incubation programs.",
+      "programs": [
+        "Biotechnology Research",
+        "Precision Agriculture",
+        "Innovation Incubation",
+        "Technology Transfer"
+      ],
+      "color": "#0891b2",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=600&fit=crop"
+    }
+  ]
+}

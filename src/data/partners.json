@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "FAO - Food and Agriculture Organization",
+    "logo": "/assets/images/partners/fao.png",
+    "category": "international"
+  },
+  {
+    "id": 2,
+    "name": "CGIAR - Agricultural Research",
+    "logo": "/assets/images/partners/cgiar.png",
+    "category": "research"
+  },
+  {
+    "id": 3,
+    "name": "World Bank Agriculture",
+    "logo": "/assets/images/partners/worldbank.png",
+    "category": "development"
+  },
+  {
+    "id": 4,
+    "name": "EU Horizon 2020",
+    "logo": "/assets/images/partners/eu.png",
+    "category": "research"
+  },
+  {
+    "id": 5,
+    "name": "African Union",
+    "logo": "/assets/images/partners/au.png",
+    "category": "international"
+  },
+  {
+    "id": 6,
+    "name": "Global Green Growth Institute",
+    "logo": "/assets/images/partners/gggi.png",
+    "category": "sustainability"
+  },
+  {
+    "id": 7,
+    "name": "Wageningen University",
+    "logo": "/assets/images/partners/wageningen.png",
+    "category": "academic"
+  },
+  {
+    "id": 8,
+    "name": "ICARDA Research Institute",
+    "logo": "/assets/images/partners/icarda.png",
+    "category": "research"
+  }
+]

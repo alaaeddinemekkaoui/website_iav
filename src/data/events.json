@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Agricultural Innovation Seminar",
+    "date": "2025-12-15",
+    "time": "10:00 AM - 2:00 PM",
+    "category": "seminar",
+    "description": "Exploring cutting-edge techniques in sustainable agriculture and modern farming practices. Industry experts will share insights on precision farming, drone technology, and AI-driven crop management.",
+    "location": "Main Auditorium",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 2,
+    "title": "Veterinary Medicine Workshop",
+    "date": "2025-12-18",
+    "time": "2:00 PM - 5:00 PM",
+    "category": "workshop",
+    "description": "Hands-on workshop on animal health management and disease prevention. Participants will learn latest diagnostic techniques and treatment protocols used in modern veterinary practice.",
+    "location": "Lab Building A",
+    "image": "https://images.unsplash.com/photo-1576091160550-112173f7f869?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 3,
+    "title": "Climate Change & Sustainability Conference",
+    "date": "2025-12-22",
+    "time": "9:00 AM - 4:00 PM",
+    "category": "conference",
+    "description": "International conference on environmental sciences and sustainable development. World-renowned researchers will present findings on climate resilience, renewable energy, and conservation strategies.",
+    "location": "Convention Center",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 4,
+    "title": "Research Presentation Day",
+    "date": "2025-12-28",
+    "time": "10:00 AM - 3:00 PM",
+    "category": "seminar",
+    "description": "Student and faculty research presentations showcasing innovation and excellence. See groundbreaking projects in agricultural technology, food science, and environmental conservation.",
+    "location": "Main Hall",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 5,
+    "title": "Precision Farming Expo",
+    "date": "2026-01-10",
+    "time": "9:00 AM - 5:00 PM",
+    "category": "workshop",
+    "description": "Exhibition of modern farming technologies, drones, IoT sensors, and smart agriculture tools. Interact with cutting-edge equipment and learn how technology is transforming agriculture.",
+    "location": "Campus Grounds",
+    "image": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&h=600&fit=crop"
+  },
+  {
+    "id": 6,
+    "title": "Green Initiatives Summit",
+    "date": "2026-01-15",
+    "time": "1:00 PM - 6:00 PM",
+    "category": "conference",
+    "description": "Summit focusing on environmental conservation and green entrepreneurship. Network with sustainability leaders and discover opportunities in the green economy sector.",
+    "location": "Convention Center",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop"
+  }
+]

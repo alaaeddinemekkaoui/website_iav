@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "IAV Hassan II Ranks Among Africa's Top Agricultural Universities",
+    "date": "2025-11-28",
+    "category": "achievement",
+    "featured": true,
+    "image": "/assets/images/news/ranking-1.jpg",
+    "excerpt": "IAV Hassan II has been recognized as one of Africa's leading institutions for agricultural and veterinary education.",
+    "content": "IAV Hassan II has been recognized as one of Africa's leading institutions for agricultural and veterinary education. The university continues to innovate in sustainable farming practices and animal health research."
+  },
+  {
+    "id": 2,
+    "title": "New Research Center for Sustainable Agriculture Inaugurated",
+    "date": "2025-11-20",
+    "category": "news",
+    "featured": false,
+    "image": "/assets/images/news/research-center-1.jpg",
+    "excerpt": "State-of-the-art facility opens to accelerate research in climate-smart agriculture.",
+    "content": "A new research center dedicated to sustainable agriculture has been officially inaugurated at IAV Hassan II, featuring cutting-edge laboratories and technology."
+  },
+  {
+    "id": 3,
+    "title": "Student Innovation Project Wins International Award",
+    "date": "2025-11-15",
+    "category": "achievement",
+    "featured": false,
+    "image": "/assets/images/news/award-1.jpg",
+    "excerpt": "IAV Hassan II students develop groundbreaking solution for water conservation in agriculture.",
+    "content": "A team of students from IAV Hassan II has won an international innovation award for their water conservation project in agriculture."
+  },
+  {
+    "id": 4,
+    "title": "Partnership with Global Agricultural Leaders Announced",
+    "date": "2025-11-08",
+    "category": "partnership",
+    "featured": false,
+    "image": "/assets/images/news/partnership-1.jpg",
+    "excerpt": "IAV Hassan II collaborates with international institutions for knowledge sharing and research.",
+    "content": "IAV Hassan II has announced strategic partnerships with leading agricultural institutions worldwide to foster collaborative research and education."
+  },
+  {
+    "id": 5,
+    "title": "New Master's Program in Climate-Smart Agriculture Launches",
+    "date": "2025-10-25",
+    "category": "program",
+    "featured": false,
+    "image": "/assets/images/news/program-1.jpg",
+    "excerpt": "Cutting-edge curriculum combining traditional knowledge with modern technology.",
+    "content": "IAV Hassan II launches an innovative Master's program in Climate-Smart Agriculture, addressing global food security challenges."
+  },
+  {
+    "id": 6,
+    "title": "Campus Sustainability Initiative: Zero Waste by 2030",
+    "date": "2025-10-12",
+    "category": "sustainability",
+    "featured": false,
+    "image": "/assets/images/news/sustainability-1.jpg",
+    "excerpt": "IAV Hassan II commits to comprehensive sustainability goals across all campus operations.",
+    "content": "The university has launched an ambitious zero-waste initiative with comprehensive sustainability goals for campus operations and research activities."
+  }
+]

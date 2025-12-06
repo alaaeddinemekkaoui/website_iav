@@ -1,0 +1,54 @@
+{
+  "stats": [
+    {
+      "id": 1,
+      "label": "Staff Members",
+      "value": 85,
+      "description": "Dedicated academic and administrative staff"
+    },
+    {
+      "id": 2,
+      "label": "Research Projects",
+      "value": 180,
+      "description": "Active research initiatives and studies"
+    },
+    {
+      "id": 3,
+      "label": "Student Population",
+      "value": 2100,
+      "description": "Including undergraduate and postgraduate"
+    },
+    {
+      "id": 4,
+      "label": "International Partners",
+      "value": 45,
+      "description": "Collaborating institutions worldwide"
+    }
+  ],
+  "recognitions": [
+    {
+      "id": 1,
+      "title": "Founded",
+      "year": 1965,
+      "description": "Established as Morocco's premier agricultural institution"
+    },
+    {
+      "id": 2,
+      "title": "Regional Leadership",
+      "year": 2015,
+      "description": "Recognized as leading agricultural research center in North Africa"
+    },
+    {
+      "id": 3,
+      "title": "International Accreditation",
+      "year": 2020,
+      "description": "ISO certified for quality management and education standards"
+    },
+    {
+      "id": 4,
+      "title": "Global Recognition",
+      "year": 2025,
+      "description": "World ranking among top agricultural universities"
+    }
+  ]
+}

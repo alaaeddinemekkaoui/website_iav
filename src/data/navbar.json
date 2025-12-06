@@ -1,0 +1,182 @@
+{
+  "navItems": [
+    {
+      "id": 1,
+      "label": "Accueil",
+      "href": "/",
+      "submenu": []
+    },
+    {
+      "id": 2,
+      "label": "IAV HASSAN II",
+      "href": "#",
+      "submenu": [
+        {
+          "id": 2.1,
+          "label": "Mission et organisation",
+          "href": "/about"
+        },
+        {
+          "id": 2.2,
+          "label": "Notre Histoire",
+          "href": "/history"
+        },
+        {
+          "id": 2.3,
+          "label": "Services",
+          "href": "/services"
+        },
+        {
+          "id": 2.4,
+          "label": "L'IAV Hassan II en Chiffres",
+          "href": "/statistics"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Etudiants",
+      "href": "#",
+      "submenu": [
+        {
+          "id": 3.1,
+          "label": "Vie Étudiante",
+          "href": "/student-life"
+        },
+        {
+          "id": 3.2,
+          "label": "Bourses et appels à projets",
+          "href": "/scholarships"
+        },
+        {
+          "id": 3.3,
+          "label": "Opportunités de financement",
+          "href": "/funding"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Formation",
+      "href": "#",
+      "submenu": [
+        {
+          "id": 4.1,
+          "label": "Organisation de la formation",
+          "href": "/formation-organization"
+        },
+        {
+          "id": 4.2,
+          "label": "Cycle Préparatoire",
+          "href": "/cycle-preparatoire"
+        },
+        {
+          "id": 4.3,
+          "label": "Cycle d'ingénieur",
+          "href": "/cycle-ingenieur"
+        },
+        {
+          "id": 4.4,
+          "label": "Médecine Vétérinaire",
+          "href": "/veterinary-medicine"
+        },
+        {
+          "id": 4.5,
+          "label": "Les Masters accrédités",
+          "href": "/masters"
+        },
+        {
+          "id": 4.6,
+          "label": "Formation Continue",
+          "href": "/continuing-education"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Recherche",
+      "href": "#",
+      "submenu": [
+        {
+          "id": 5.1,
+          "label": "Recherche Scientifique",
+          "href": "/research-scientific"
+        },
+        {
+          "id": 5.2,
+          "label": "Centres de Recherche",
+          "href": "/research-centers"
+        },
+        {
+          "id": 5.3,
+          "label": "Publications",
+          "href": "/publications"
+        },
+        {
+          "id": 5.4,
+          "label": "Projets de Recherche",
+          "href": "/research-projects"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Coopération",
+      "href": "#",
+      "submenu": [
+        {
+          "id": 6.1,
+          "label": "Coopération Nationale",
+          "href": "/cooperation-national"
+        },
+        {
+          "id": 6.2,
+          "label": "Coopération Internationale",
+          "href": "/cooperation-international"
+        },
+        {
+          "id": 6.3,
+          "label": "Opportunités de financement",
+          "href": "/financing-opportunities"
+        },
+        {
+          "id": 6.4,
+          "label": "Nos Partenaires",
+          "href": "/partners"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Ethique",
+      "href": "#",
+      "submenu": [
+        {
+          "id": 7.1,
+          "label": "Présentation",
+          "href": "/ethics-presentation"
+        },
+        {
+          "id": 7.2,
+          "label": "Objet et champs d'action",
+          "href": "/ethics-scope"
+        },
+        {
+          "id": 7.3,
+          "label": "Dépôt et examen des demandes",
+          "href": "/ethics-requests"
+        },
+        {
+          "id": 7.4,
+          "label": "Suivi des projets",
+          "href": "/ethics-monitoring"
+        },
+        {
+          "id": 7.5,
+          "label": "Formulaires et ressources en ligne",
+          "href": "/ethics-forms"
+        }
+      ]
+    }
+  ]
+}

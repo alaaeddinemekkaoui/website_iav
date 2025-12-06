@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Agronomy & Crop Sciences",
+    "icon": "fa-leaf",
+    "description": "Master sustainable crop production, soil management, and modern agricultural techniques.",
+    "programs": ["Bachelor in Agronomy", "Master in Plant Sciences", "PhD in Crop Improvement"],
+    "color": "#2d7a2d"
+  },
+  {
+    "id": 2,
+    "title": "Veterinary Medicine",
+    "icon": "fa-heart",
+    "description": "Train animal health professionals in disease prevention, treatment, and public health.",
+    "programs": ["DVM - Doctor of Veterinary Medicine", "Master in Animal Health", "PhD in Epidemiology"],
+    "color": "#1e5a8e"
+  },
+  {
+    "id": 3,
+    "title": "Environmental Sciences",
+    "icon": "fa-tree",
+    "description": "Address environmental challenges through sustainable resource management and conservation.",
+    "programs": ["Bachelor in Environmental Science", "Master in Ecology", "PhD in Conservation Biology"],
+    "color": "#0d7a66"
+  },
+  {
+    "id": 4,
+    "title": "Food Science & Technology",
+    "icon": "fa-flask",
+    "description": "Develop food safety standards and innovative processing technologies for a secure food supply.",
+    "programs": ["Bachelor in Food Science", "Master in Food Technology", "Professional Certifications"],
+    "color": "#d97706"
+  },
+  {
+    "id": 5,
+    "title": "Agricultural Economics",
+    "icon": "fa-chart-line",
+    "description": "Analyze agricultural markets and develop sustainable economic policies for rural development.",
+    "programs": ["Bachelor in Ag Economics", "Master in Development Economics", "Professional Masters"],
+    "color": "#7c3aed"
+  },
+  {
+    "id": 6,
+    "title": "Research & Innovation",
+    "icon": "fa-microscope",
+    "description": "Lead cutting-edge research in biotechnology, precision farming, and climate adaptation.",
+    "programs": ["Research Centers", "Collaborative Projects", "Industrial Partnerships"],
+    "color": "#dc2626"
+  }
+]

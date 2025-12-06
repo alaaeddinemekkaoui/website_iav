@@ -1,0 +1,62 @@
+{
+  "campuses": [
+    {
+      "id": 1,
+      "name": "Campus Rabat",
+      "address": "Madinat Al Irfane, BP 6202, Rabat, MAROC",
+      "phone": ["+212 5 377 717 45", "+212 5 377 717 58", "+212 5 377 717 59"],
+      "email": "contact@iav.ac.ma",
+      "coordinates": {
+        "lat": 34.0209,
+        "lng": -6.8347
+      }
+    },
+    {
+      "id": 2,
+      "name": "Campus Agadir",
+      "address": "km 2, route de Taroudant, Ait-Melloul, Maroc",
+      "phone": ["+212 5 282 410 06", "+212 5 282 410 55"],
+      "email": "agadir@iav.ac.ma",
+      "coordinates": {
+        "lat": 30.3395,
+        "lng": -9.5631
+      }
+    }
+  ],
+  "socialMedia": [
+    {
+      "id": 1,
+      "name": "Facebook",
+      "icon": "fab fa-facebook-f",
+      "url": "https://www.facebook.com/IAV.HASSANII.IAV/",
+      "color": "#1877F2"
+    },
+    {
+      "id": 2,
+      "name": "YouTube",
+      "icon": "fab fa-youtube",
+      "url": "https://www.youtube.com/channel/UCB0EQlTBtsmzFl23_cZNFTA",
+      "color": "#FF0000"
+    },
+    {
+      "id": 3,
+      "name": "LinkedIn",
+      "icon": "fab fa-linkedin-in",
+      "url": "https://www.linkedin.com/school/15096152/",
+      "color": "#0A66C2"
+    },
+    {
+      "id": 4,
+      "name": "Flickr",
+      "icon": "fab fa-flickr",
+      "url": "https://www.flickr.com/photos/161618249@N03/albums/",
+      "color": "#0063DC"
+    }
+  ],
+  "identifiers": {
+    "fiscal_id": "33 46 703",
+    "ice": "00 21 36 09 30 00 040",
+    "h2020_pic": "998781744",
+    "organization_id": "E10205712"
+  }
+}

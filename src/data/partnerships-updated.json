@@ -1,0 +1,94 @@
+{
+  "partners": [
+    {
+      "id": 1,
+      "name": "Food and Agriculture Organization",
+      "shortName": "FAO",
+      "logo": "https://www.fao.org/typo3conf/ext/fao_theme/Resources/Public/img/logo-en.svg",
+      "category": "International Organization",
+      "description": "United Nations agency leading efforts to defeat hunger and improve nutrition and food security.",
+      "collaboration": "Joint research programs and capacity building initiatives"
+    },
+    {
+      "id": 2,
+      "name": "CGIAR",
+      "shortName": "CGIAR",
+      "logo": "https://cgiar.org/wp-content/uploads/2022/05/cgiar-logo.svg",
+      "category": "Research Network",
+      "description": "Global agricultural research partnership dedicated to transforming food systems and improving livelihoods.",
+      "collaboration": "Collaborative research in sustainable agriculture and climate adaptation"
+    },
+    {
+      "id": 3,
+      "name": "World Bank",
+      "shortName": "World Bank",
+      "logo": "https://www.worldbank.org/content/dam/wbr/logo/logo-en.svg",
+      "category": "Development Organization",
+      "description": "International financial institution providing loans and grants for development projects in emerging economies.",
+      "collaboration": "Agricultural development projects and rural financing initiatives"
+    },
+    {
+      "id": 4,
+      "name": "European Commission - Horizon Europe",
+      "shortName": "Horizon Europe",
+      "logo": "https://ec.europa.eu/info/sites/default/files/about_the_european_commission/eu_budget/mff_2021-2027/1_en_act_part1_v12.svg",
+      "category": "Research Funding",
+      "description": "EU's key funding programme for research and innovation across Europe.",
+      "collaboration": "Research projects in sustainable agriculture and environmental innovation"
+    },
+    {
+      "id": 5,
+      "name": "African Union",
+      "shortName": "African Union",
+      "logo": "https://au.int/sites/default/files/logo.png",
+      "category": "Continental Organization",
+      "description": "Continental organization comprising all 55 African Union member states.",
+      "collaboration": "Pan-African agricultural development initiatives and policy harmonization"
+    },
+    {
+      "id": 6,
+      "name": "Global Green Growth Institute",
+      "shortName": "GGGI",
+      "logo": "https://gggi.org/wp-content/uploads/2019/02/GGGI-logo-RGB.png",
+      "category": "Sustainability",
+      "description": "International organization dedicated to promoting a new model of economic growth that is environmentally sustainable.",
+      "collaboration": "Green agriculture and climate-smart practices implementation"
+    },
+    {
+      "id": 7,
+      "name": "Wageningen University & Research",
+      "shortName": "Wageningen",
+      "logo": "https://www.wur.nl/upload/d924349b-e685-4af7-98b1-e9326d6bc0b8_WUR_logo_EN_RGB.png",
+      "category": "Academic Institution",
+      "description": "Leading international university for life sciences and agriculture research.",
+      "collaboration": "Student exchange programs and joint research initiatives"
+    },
+    {
+      "id": 8,
+      "name": "International Center for Agricultural Research in Dry Areas",
+      "shortName": "ICARDA",
+      "logo": "https://www.icarda.org/sites/default/files/logo.png",
+      "category": "Research Center",
+      "description": "Non-profit research organization conducting research on agriculture, natural resources and policy in dry areas.",
+      "collaboration": "Research on drought-resistant crops and water management"
+    }
+  ],
+  "collaborationInfo": {
+    "title": "Strategic Partnerships",
+    "description": "IAV Hassan II collaborates with leading international organizations, universities, and research institutions to advance agricultural science, food security, and environmental sustainability across Africa and globally.",
+    "benefits": [
+      {
+        "title": "Knowledge Exchange",
+        "description": "Access to latest research findings, methodologies, and best practices from international partners"
+      },
+      {
+        "title": "Joint Research",
+        "description": "Collaborative research projects addressing critical challenges in agriculture and sustainable development"
+      },
+      {
+        "title": "Student Mobility",
+        "description": "Exchange programs and international internship opportunities for students to gain global experience"
+      }
+    ]
+  }
+}
