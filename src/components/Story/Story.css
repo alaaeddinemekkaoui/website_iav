@@ -143,8 +143,10 @@
   top: 0;
   bottom: 0;
   width: 3px;
-  background: linear-gradient(180deg, #c41e3a 0%, #c41e3a50 50%, #c41e3a 100%);
+  background: linear-gradient(180deg, #c41e3a 0%, #c41e3a 25%, #2d7a2d 25%, #2d7a2d 50%, #c41e3a 50%, #c41e3a 75%, #2d7a2d 75%, #2d7a2d 100%);
   transform: translateX(-50%);
+  box-shadow: 0 0 8px rgba(196, 30, 58, 0.3);
+  animation: timelineExpand 1.2s ease-out forwards;
 }
 
 /* Timeline Items */
@@ -152,7 +154,7 @@
   position: relative;
   margin-bottom: 3rem;
   padding: 0 2rem;
-  opacity: 0.6;
+  opacity: 1;
   transition: all 0.4s ease;
 }
 
@@ -251,12 +253,23 @@
 
 @keyframes slideIn {
   from {
-    opacity: 0.4;
+    opacity: 0;
     transform: translateY(20px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes timelineExpand {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: 100%;
+    opacity: 1;
   }
 }
 

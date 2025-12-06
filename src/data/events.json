@@ -2,61 +2,79 @@
   {
     "id": 1,
     "title": "Agricultural Innovation Seminar",
+    "title_fr": "Séminaire sur l’innovation agricole",
     "date": "2025-12-15",
     "time": "10:00 AM - 2:00 PM",
     "category": "seminar",
     "description": "Exploring cutting-edge techniques in sustainable agriculture and modern farming practices. Industry experts will share insights on precision farming, drone technology, and AI-driven crop management.",
+    "description_fr": "Exploration des techniques de pointe en agriculture durable et pratiques agricoles modernes. Des experts partageront des éclairages sur l’agriculture de précision, les drones et la gestion des cultures par l’IA.",
     "location": "Main Auditorium",
+    "location_fr": "Grand auditorium",
     "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
   },
   {
     "id": 2,
     "title": "Veterinary Medicine Workshop",
+    "title_fr": "Atelier de médecine vétérinaire",
     "date": "2025-12-18",
     "time": "2:00 PM - 5:00 PM",
     "category": "workshop",
     "description": "Hands-on workshop on animal health management and disease prevention. Participants will learn latest diagnostic techniques and treatment protocols used in modern veterinary practice.",
+    "description_fr": "Atelier pratique sur la gestion de la santé animale et la prévention des maladies. Les participants découvriront les dernières techniques de diagnostic et protocoles de traitement utilisés en pratique vétérinaire moderne.",
     "location": "Lab Building A",
-    "image": "https://images.unsplash.com/photo-1576091160550-112173f7f869?w=800&h=600&fit=crop"
+    "location_fr": "Bâtiment Laboratoire A",
+    "image": "https://veterinary.stmatthews.edu/uploads/sites/8/2024/01/Career-in-Veterinary-Medicine.png?w=1024"
   },
   {
     "id": 3,
     "title": "Climate Change & Sustainability Conference",
+    "title_fr": "Conférence sur le climat et la durabilité",
     "date": "2025-12-22",
     "time": "9:00 AM - 4:00 PM",
     "category": "conference",
     "description": "International conference on environmental sciences and sustainable development. World-renowned researchers will present findings on climate resilience, renewable energy, and conservation strategies.",
+    "description_fr": "Conférence internationale sur les sciences de l’environnement et le développement durable. Des chercheurs de renom présenteront des travaux sur la résilience climatique, les énergies renouvelables et les stratégies de conservation.",
     "location": "Convention Center",
+    "location_fr": "Centre de conventions",
     "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop"
   },
   {
     "id": 4,
     "title": "Research Presentation Day",
+    "title_fr": "Journée de présentation des recherches",
     "date": "2025-12-28",
     "time": "10:00 AM - 3:00 PM",
     "category": "seminar",
     "description": "Student and faculty research presentations showcasing innovation and excellence. See groundbreaking projects in agricultural technology, food science, and environmental conservation.",
+    "description_fr": "Présentations de recherche d’étudiants et d’enseignants mettant en avant innovation et excellence. Découvrez des projets majeurs en technologie agricole, sciences alimentaires et conservation environnementale.",
     "location": "Main Hall",
+    "location_fr": "Salle principale",
     "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
   },
   {
     "id": 5,
     "title": "Precision Farming Expo",
+    "title_fr": "Salon de l’agriculture de précision",
     "date": "2026-01-10",
     "time": "9:00 AM - 5:00 PM",
     "category": "workshop",
     "description": "Exhibition of modern farming technologies, drones, IoT sensors, and smart agriculture tools. Interact with cutting-edge equipment and learn how technology is transforming agriculture.",
+    "description_fr": "Exposition des technologies agricoles modernes, drones, capteurs IoT et outils intelligents. Interagissez avec des équipements de pointe et découvrez comment la technologie transforme l’agriculture.",
     "location": "Campus Grounds",
+    "location_fr": "Espaces du campus",
     "image": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&h=600&fit=crop"
   },
   {
     "id": 6,
     "title": "Green Initiatives Summit",
+    "title_fr": "Sommet des initiatives vertes",
     "date": "2026-01-15",
     "time": "1:00 PM - 6:00 PM",
     "category": "conference",
     "description": "Summit focusing on environmental conservation and green entrepreneurship. Network with sustainability leaders and discover opportunities in the green economy sector.",
+    "description_fr": "Sommet axé sur la conservation de l’environnement et l’entrepreneuriat vert. Réseautez avec des leaders de la durabilité et découvrez les opportunités de l’économie verte.",
     "location": "Convention Center",
+    "location_fr": "Centre de conventions",
     "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=600&fit=crop"
   }
 ]

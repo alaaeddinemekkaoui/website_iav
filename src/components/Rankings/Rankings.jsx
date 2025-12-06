@@ -1,11 +1,49 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import { useLanguage } from '../../context/LanguageContext';
 import rankingsData from '../../data/rankings-real.json';
 import './Rankings.css';
 
+const Counter = ({ from = 0, to, duration = 1.5 }) => {
+  const [count, setCount] = React.useState(from);
+
+  React.useEffect(() => {
+    setCount(from);
+    let start;
+    const timer = (timestamp) => {
+      if (!start) start = timestamp;
+      const progress = (timestamp - start) / (duration * 1000);
+      
+      if (progress < 1) {
+        setCount(Math.floor(from + (to - from) * progress));
+        requestAnimationFrame(timer);
+      } else {
+        setCount(to);
+      }
+    };
+    requestAnimationFrame(timer);
+  }, [to, from, duration]);
+
+  return <span>{count}</span>;
+};
+
 const Rankings = () => {
   const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
+  const { t, language } = useLanguage();
+  const isFrench = language === 'fr';
+
+  const localizedRecognitions = useMemo(() => rankingsData.recognitions.map(item => ({
+    ...item,
+    title: isFrench ? item.title_fr || item.title : item.title,
+    description: isFrench ? item.description_fr || item.description : item.description,
+  })), [isFrench]);
+
+  const localizedStats = useMemo(() => rankingsData.stats.map(stat => ({
+    ...stat,
+    label: isFrench ? stat.label_fr || stat.label : stat.label,
+    description: isFrench ? stat.description_fr || stat.description : stat.description,
+  })), [isFrench]);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -29,8 +67,8 @@ const Rankings = () => {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
         >
-          <h2>Rankings & Recognition</h2>
-          <p>Excellence acknowledged at national, continental, and international levels</p>
+          <h2>{t('rankings_title')}</h2>
+          <p>{t('rankings_subtitle')}</p>
         </motion.div>
 
         <motion.div
@@ -39,7 +77,7 @@ const Rankings = () => {
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
         >
-          {rankingsData.recognitions.map((item, index) => (
+          {localizedRecognitions.map((item, index) => (
             <motion.div
               key={index}
               className="ranking-card"
@@ -61,9 +99,15 @@ const Rankings = () => {
           transition={{ duration: 0.6, delay: 0.5 }}
         >
           <div className="stats-grid">
-            {rankingsData.stats.map((stat) => (
+            {localizedStats.map((stat) => (
               <div key={stat.id} className="stat-item">
-                <div className="stat-number">{stat.value}</div>
+                <div className="stat-number">
+                  {inView ? (
+                    <Counter from={0} to={parseInt(stat.value)} duration={2} />
+                  ) : (
+                    stat.value
+                  )}
+                </div>
                 <div className="stat-label">{stat.label}</div>
                 <p className="stat-description">{stat.description}</p>
               </div>

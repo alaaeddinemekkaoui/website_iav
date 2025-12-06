@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import contactData from '../../data/contact.json';
+import { useLanguage } from '../../context/LanguageContext';
 import './Footer.css';
 
 const Footer = () => {
   const [showScrollTop, setShowScrollTop] = useState(false);
+  const { t } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -54,7 +56,7 @@ const Footer = () => {
                 <span>IAV Hassan II</span>
               </div>
               <p>
-                Leading institution for agricultural and veterinary education, research, and innovation in Africa.
+                {t('footer_about_text')}
               </p>
               <div className="social-links">
                 {socialMedia.map((social) => (
@@ -75,18 +77,18 @@ const Footer = () => {
 
             {/* Quick Links */}
             <motion.div className="footer-section" variants={itemVariants}>
-              <h4>Quick Links</h4>
+              <h4>{t('footer_quick_links')}</h4>
               <ul>
-                <li><a href="/#domains">Academic Domains</a></li>
-                <li><a href="/#agenda">Events</a></li>
-                <li><a href="/#news">News & Stories</a></li>
-                <li><a href="/#partnerships">Partnerships</a></li>
+                <li><a href="/#domains">{t('footer_academic_domains')}</a></li>
+                <li><a href="/#agenda">{t('footer_events')}</a></li>
+                <li><a href="/#news">{t('footer_news_stories')}</a></li>
+                <li><a href="/#partnerships">{t('footer_partnerships')}</a></li>
               </ul>
             </motion.div>
 
             {/* Contact */}
             <motion.div className="footer-section" variants={itemVariants}>
-              <h4>Contact Us</h4>
+              <h4>{t('footer_contact_us')}</h4>
               <div className="contact-info">
                 <p className="contact-item">
                   <i className="fas fa-map-marker-alt"></i>
@@ -105,7 +107,7 @@ const Footer = () => {
 
             {/* Additional Campus */}
             <motion.div className="footer-section" variants={itemVariants}>
-              <h4>Campus Agadir</h4>
+              <h4>{t('footer_campus_agadir')}</h4>
               <div className="contact-info">
                 <p className="contact-item">
                   <i className="fas fa-map-marker-alt"></i>
@@ -133,11 +135,11 @@ const Footer = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.5 }}
         >
-          <p>&copy; 2025 IAV Hassan II. All rights reserved.</p>
+          <p>&copy; 2025 IAV Hassan II. {t('footer_rights')}.</p>
           <div className="footer-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
-            <a href="#">Legal Notice</a>
+            <a href="#">{t('footer_privacy')}</a>
+            <a href="#">{t('footer_terms')}</a>
+            <a href="#">{t('footer_legal')}</a>
           </div>
         </motion.div>
       </div>

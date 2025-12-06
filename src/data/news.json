@@ -2,61 +2,79 @@
   {
     "id": 1,
     "title": "IAV Hassan II Ranks Among Africa's Top Agricultural Universities",
+    "title_fr": "L’IAV Hassan II parmi les meilleures universités agricoles d’Afrique",
     "date": "2025-11-28",
     "category": "achievement",
     "featured": true,
     "image": "/assets/images/news/ranking-1.jpg",
     "excerpt": "IAV Hassan II has been recognized as one of Africa's leading institutions for agricultural and veterinary education.",
+    "excerpt_fr": "L’IAV Hassan II est reconnue comme l’une des principales institutions africaines d’enseignement agricole et vétérinaire.",
     "content": "IAV Hassan II has been recognized as one of Africa's leading institutions for agricultural and veterinary education. The university continues to innovate in sustainable farming practices and animal health research."
+    ,"content_fr": "L’IAV Hassan II est reconnue comme l’une des principales institutions africaines d’enseignement agricole et vétérinaire. L’université continue d’innover en agriculture durable et en recherche sur la santé animale."
   },
   {
     "id": 2,
     "title": "New Research Center for Sustainable Agriculture Inaugurated",
+    "title_fr": "Inauguration d’un nouveau centre de recherche en agriculture durable",
     "date": "2025-11-20",
     "category": "news",
     "featured": false,
     "image": "/assets/images/news/research-center-1.jpg",
     "excerpt": "State-of-the-art facility opens to accelerate research in climate-smart agriculture.",
+    "excerpt_fr": "Une installation de pointe ouvre pour accélérer la recherche en agriculture climato-intelligente.",
     "content": "A new research center dedicated to sustainable agriculture has been officially inaugurated at IAV Hassan II, featuring cutting-edge laboratories and technology."
+    ,"content_fr": "Un nouveau centre de recherche dédié à l’agriculture durable a été officiellement inauguré à l’IAV Hassan II, doté de laboratoires et technologies de pointe."
   },
   {
     "id": 3,
     "title": "Student Innovation Project Wins International Award",
+    "title_fr": "Un projet étudiant primé à l’international",
     "date": "2025-11-15",
     "category": "achievement",
     "featured": false,
     "image": "/assets/images/news/award-1.jpg",
     "excerpt": "IAV Hassan II students develop groundbreaking solution for water conservation in agriculture.",
+    "excerpt_fr": "Des étudiants de l’IAV Hassan II développent une solution innovante pour économiser l’eau en agriculture.",
     "content": "A team of students from IAV Hassan II has won an international innovation award for their water conservation project in agriculture."
+    ,"content_fr": "Une équipe d’étudiants de l’IAV Hassan II a remporté un prix international d’innovation pour son projet d’économie d’eau en agriculture."
   },
   {
     "id": 4,
     "title": "Partnership with Global Agricultural Leaders Announced",
+    "title_fr": "Annonce d’un partenariat avec des leaders agricoles mondiaux",
     "date": "2025-11-08",
     "category": "partnership",
     "featured": false,
     "image": "/assets/images/news/partnership-1.jpg",
     "excerpt": "IAV Hassan II collaborates with international institutions for knowledge sharing and research.",
+    "excerpt_fr": "L’IAV Hassan II collabore avec des institutions internationales pour le partage de connaissances et la recherche.",
     "content": "IAV Hassan II has announced strategic partnerships with leading agricultural institutions worldwide to foster collaborative research and education."
+    ,"content_fr": "L’IAV Hassan II annonce des partenariats stratégiques avec des institutions agricoles de premier plan dans le monde afin de renforcer la recherche et l’enseignement collaboratifs."
   },
   {
     "id": 5,
     "title": "New Master's Program in Climate-Smart Agriculture Launches",
+    "title_fr": "Lancement d’un nouveau master en agriculture climato-intelligente",
     "date": "2025-10-25",
     "category": "program",
     "featured": false,
     "image": "/assets/images/news/program-1.jpg",
     "excerpt": "Cutting-edge curriculum combining traditional knowledge with modern technology.",
+    "excerpt_fr": "Un programme innovant combinant savoir-faire traditionnel et technologies modernes.",
     "content": "IAV Hassan II launches an innovative Master's program in Climate-Smart Agriculture, addressing global food security challenges."
+    ,"content_fr": "L’IAV Hassan II lance un master innovant en agriculture climato-intelligente pour répondre aux enjeux mondiaux de sécurité alimentaire."
   },
   {
     "id": 6,
     "title": "Campus Sustainability Initiative: Zero Waste by 2030",
+    "title_fr": "Initiative campus durable : zéro déchet d’ici 2030",
     "date": "2025-10-12",
     "category": "sustainability",
     "featured": false,
     "image": "/assets/images/news/sustainability-1.jpg",
     "excerpt": "IAV Hassan II commits to comprehensive sustainability goals across all campus operations.",
+    "excerpt_fr": "L’IAV Hassan II s’engage dans des objectifs de durabilité couvrant l’ensemble du campus.",
     "content": "The university has launched an ambitious zero-waste initiative with comprehensive sustainability goals for campus operations and research activities."
+    ,"content_fr": "L’université lance une ambitieuse initiative zéro déchet avec des objectifs de durabilité pour les opérations du campus et les activités de recherche."
   }
 ]

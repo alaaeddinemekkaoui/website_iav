@@ -129,37 +129,77 @@
   font-size: 1.2rem;
 }
 
+/* Progress Bar */
+.hero-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: white;
+  z-index: 9999;
+  animation: slideProgress 5s linear forwards;
+}
+
+@keyframes slideProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
 /* Slider Indicators */
 .slider-indicators {
-  position: absolute;
-  bottom: 30px;
+  position: fixed;
+  bottom: 80px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
-  gap: 1rem;
+  gap: 0.75rem;
   z-index: 4;
+  opacity: 1;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  visibility: visible;
+}
+
+.slider-indicators.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.slider-indicators.visible {
+  opacity: 1;
+  visibility: visible;
 }
 
 .indicator {
-  width: 12px;
-  height: 12px;
+  width: 16px;
+  height: 16px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.5);
-  border: none;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px solid white;
   cursor: pointer;
   transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.indicator:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: scale(1.1);
 }
 
 .indicator.active {
   background: white;
-  width: 30px;
-  border-radius: 6px;
+  width: 32px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.5);
 }
 
 /* Scroll Indicator */
 .scroll-indicator {
-  position: absolute;
-  bottom: 100px;
+  position: fixed;
+  bottom: 20px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -170,6 +210,7 @@
   font-weight: 500;
   z-index: 4;
   animation: bounce 2s infinite;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
 
 .scroll-indicator i {
@@ -216,6 +257,26 @@
    RESPONSIVE
    ======================================== */
 
+@media (max-width: 1024px) {
+  .slider-indicators {
+    bottom: 70px;
+    gap: 0.6rem;
+  }
+
+  .indicator {
+    width: 14px;
+    height: 14px;
+  }
+
+  .indicator.active {
+    width: 28px;
+  }
+
+  .scroll-indicator {
+    bottom: 40px;
+  }
+}
+
 @media (max-width: 768px) {
   .hero-section {
     height: 80vh;
@@ -225,6 +286,29 @@
   .hero-title {
     font-size: 2rem;
     margin-bottom: 0.5rem;
+  }
+
+  .slider-indicators {
+    bottom: 60px;
+    gap: 0.5rem;
+  }
+
+  .indicator {
+    width: 12px;
+    height: 12px;
+  }
+
+  .indicator.active {
+    width: 24px;
+  }
+
+  .scroll-indicator {
+    bottom: 30px;
+    font-size: 0.9rem;
+  }
+
+  .scroll-indicator i {
+    font-size: 1.2rem;
   }
 
   .hero-subtitle {

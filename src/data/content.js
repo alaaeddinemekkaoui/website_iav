@@ -1,32 +1,44 @@
 export const missionVision = {
   mission: {
     title: "Our Mission",
-    description: "To provide world-class education and conduct innovative research in agriculture, veterinary science, and environmental sustainability, preparing leaders who will address global food security and environmental challenges."
+    title_fr: "Notre mission",
+    description: "To provide world-class education and conduct innovative research in agriculture, veterinary science, and environmental sustainability, preparing leaders who will address global food security and environmental challenges.",
+    description_fr: "Offrir une formation de classe mondiale et mener des recherches innovantes en agriculture, sciences vétérinaires et durabilité environnementale afin de former des leaders capables de relever les défis de la sécurité alimentaire et de l’environnement."
   },
   vision: {
     title: "Our Vision",
-    description: "To be Africa's leading institution for sustainable agricultural development, creating knowledge and innovations that transform rural economies and build climate-resilient communities."
+    title_fr: "Notre vision",
+    description: "To be Africa's leading institution for sustainable agricultural development, creating knowledge and innovations that transform rural economies and build climate-resilient communities.",
+    description_fr: "Être l’institution africaine de référence en développement agricole durable, créant connaissances et innovations pour transformer les économies rurales et bâtir des communautés résilientes au climat."
   },
   values: [
     {
       icon: "fa-graduation-cap",
       title: "Excellence",
-      description: "Pursuing highest standards in education, research, and service."
+      title_fr: "Excellence",
+      description: "Pursuing highest standards in education, research, and service.",
+      description_fr: "Atteindre les plus hauts standards en enseignement, recherche et service."
     },
     {
       icon: "fa-handshake",
       title: "Collaboration",
-      description: "Building partnerships with communities, institutions, and industries."
+      title_fr: "Collaboration",
+      description: "Building partnerships with communities, institutions, and industries.",
+      description_fr: "Construire des partenariats avec les communautés, les institutions et les industries."
     },
     {
       icon: "fa-globe",
       title: "Sustainability",
-      description: "Committed to environmental stewardship and social responsibility."
+      title_fr: "Durabilité",
+      description: "Committed to environmental stewardship and social responsibility.",
+      description_fr: "Engagés pour la protection de l’environnement et la responsabilité sociale."
     },
     {
       icon: "fa-lightbulb",
       title: "Innovation",
-      description: "Driving transformative solutions to agricultural challenges."
+      title_fr: "Innovation",
+      description: "Driving transformative solutions to agricultural challenges.",
+      description_fr: "Porter des solutions transformantes aux défis agricoles."
     }
   ]
 };
@@ -35,31 +47,41 @@ export const timeline = [
   {
     year: "1965",
     title: "Foundation",
+    title_fr: "Fondation",
     description: "IAV Hassan II is established as Morocco's premier agricultural and veterinary institution.",
+    description_fr: "Création de l’IAV Hassan II, première institution agricole et vétérinaire du Maroc.",
     image: "/assets/images/timeline/1965.jpg"
   },
   {
     year: "1980",
     title: "Regional Expansion",
+    title_fr: "Expansion régionale",
     description: "Expansion of research facilities and international collaboration programs.",
+    description_fr: "Extension des infrastructures de recherche et programmes de collaboration internationale.",
     image: "/assets/images/timeline/1980.jpg"
   },
   {
     year: "2000",
     title: "Digital Transformation",
+    title_fr: "Transformation numérique",
     description: "Integration of modern technology and online learning platforms.",
+    description_fr: "Intégration des technologies modernes et des plateformes d’apprentissage en ligne.",
     image: "/assets/images/timeline/2000.jpg"
   },
   {
     year: "2015",
     title: "Sustainability Focus",
+    title_fr: "Cap sur la durabilité",
     description: "Launch of comprehensive sustainability and climate change research initiatives.",
+    description_fr: "Lancement d’initiatives de recherche complètes sur la durabilité et le changement climatique.",
     image: "/assets/images/timeline/2015.jpg"
   },
   {
     year: "2023",
     title: "Global Recognition",
+    title_fr: "Reconnaissance mondiale",
     description: "Ranked among Africa's top agricultural universities with expanding international partnerships.",
+    description_fr: "Classée parmi les meilleures universités agricoles d’Afrique avec des partenariats internationaux en expansion.",
     image: "/assets/images/timeline/2023.jpg"
   }
 ];

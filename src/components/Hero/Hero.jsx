@@ -1,28 +1,44 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import { useLanguage } from '../../context/LanguageContext';
 import './Hero.css';
 
 const Hero = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [showIndicators, setShowIndicators] = useState(true);
+  const { t } = useLanguage();
 
   const slides = [
     {
       id: 1,
       title: 'Institut Agronomique et Vétérinaire Hassan II',
       subtitle: 'Shaping Sustainable Futures',
-      image: 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80'
+      image: 'https://images.unsplash.com/photo-1523419400525-2238b1188102?auto=format&fit=crop&w=1600&q=80'
     },
     {
       id: 2,
       title: 'World-Class Education',
       subtitle: 'Excellence in Agriculture & Veterinary Sciences',
-      image: 'https://images.unsplash.com/photo-1576091160550-112173f7f869?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80'
+      image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80'
     },
     {
       id: 3,
       title: 'Innovation & Research',
       subtitle: 'Addressing Global Challenges',
-      image: 'https://images.unsplash.com/photo-1578996999985-d0c1a0a22f3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80'
+      image: 'https://images.unsplash.com/photo-1508387024700-9fe5c0b37f1d?auto=format&fit=crop&w=1600&q=80'
+    },
+    {
+      id: 4,
+      title: 'Sustainable Agriculture',
+      subtitle: 'Building a Greener Future',
+      image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80'
+    },
+    {
+      id: 5,
+      title: 'Veterinary Excellence',
+      subtitle: 'Caring for Animal Health Worldwide',
+      image: 'https://images.unsplash.com/photo-1525253086316-d0c936c814f8?auto=format&fit=crop&w=1600&q=80'
     }
   ];
 
@@ -32,6 +48,19 @@ const Hero = () => {
     }, 5000);
     return () => clearInterval(interval);
   }, [slides.length]);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 100) {
+        setShowIndicators(false);
+      } else {
+        setShowIndicators(true);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -48,6 +77,9 @@ const Hero = () => {
 
   return (
     <div className="hero-section">
+      {/* Progress Bar */}
+      <div key={currentSlide} className="hero-progress-bar"></div>
+
       {/* Background Slider */}
       {slides.map((slide, index) => (
         <div
@@ -77,26 +109,16 @@ const Hero = () => {
           </motion.p>
 
           <motion.div variants={itemVariants} className="hero-buttons">
-            <a href="#domains" className="btn btn-primary" onClick={(e) => {
-              e.preventDefault();
-              document.getElementById('domains')?.scrollIntoView({ behavior: 'smooth' });
-            }}>
-              <i className="fas fa-graduation-cap"></i>
-              Discover Our Programs
-            </a>
-            <a href="#agenda" className="btn btn-secondary" onClick={(e) => {
-              e.preventDefault();
-              document.getElementById('agenda')?.scrollIntoView({ behavior: 'smooth' });
-            }}>
+            <Link to="/events" className="btn btn-secondary">
               <i className="fas fa-calendar-alt"></i>
-              Explore Events
-            </a>
+              {t('explore_events')}
+            </Link>
           </motion.div>
         </motion.div>
       </div>
 
       {/* Slider Indicators */}
-      <div className="slider-indicators">
+      <div className={`slider-indicators ${showIndicators ? 'visible' : 'hidden'}`}>
         {slides.map((_, index) => (
           <button
             key={index}
@@ -109,7 +131,6 @@ const Hero = () => {
 
       {/* Scroll Indicator */}
       <div className="scroll-indicator">
-        <span>Scroll to explore</span>
         <i className="fas fa-chevron-down"></i>
       </div>
     </div>

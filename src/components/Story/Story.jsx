@@ -2,44 +2,102 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { timeline, missionVision } from '../../data/content';
+import { useLanguage } from '../../context/LanguageContext';
 import './Story.css';
 
-const TimelineItem = ({ item, index }) => {
+const Counter = ({ from = 0, to, duration = 1 }) => {
+  const [count, setCount] = React.useState(from);
+  const nodeRef = React.useRef();
+
+  React.useEffect(() => {
+    setCount(from);
+    let start;
+    const timer = (timestamp) => {
+      if (!start) start = timestamp;
+      const progress = (timestamp - start) / (duration * 1000);
+      
+      if (progress < 1) {
+        setCount(Math.floor(from + (to - from) * progress));
+        requestAnimationFrame(timer);
+      } else {
+        setCount(to);
+      }
+    };
+    requestAnimationFrame(timer);
+  }, [to, from, duration]);
+
+  return <span ref={nodeRef}>{count}</span>;
+};
+
+const TimelineItem = ({ item, index, totalItems }) => {
   const { ref, inView } = useInView({ 
-    threshold: 0.5,
+    threshold: 0.3,
     triggerOnce: false
   });
+
+  const isLeft = index % 2 === 0;
+  const staggerDelay = index * 0.1;
+  const yearNum = parseInt(item.year);
+  const itemColor = index % 2 === 0 ? '#c41e3a' : '#2d7a2d'; // Red and Green alternating
 
   return (
     <motion.div
       key={index}
       ref={ref}
-      className={`timeline-item ${index % 2 === 0 ? 'left' : 'right'}`}
-      initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-      animate={inView ? { opacity: 1, x: 0 } : {}}
-      transition={{ duration: 0.6 }}
+      className={`timeline-item ${isLeft ? 'left' : 'right'}`}
+      initial={{ opacity: 0, x: isLeft ? -60 : 60 }}
+      animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: isLeft ? -60 : 60 }}
+      transition={{ 
+        duration: 0.7,
+        delay: staggerDelay,
+        type: 'spring',
+        stiffness: 100
+      }}
     >
       <div className="timeline-content">
         <motion.span 
           className="timeline-year"
-          animate={inView ? { scale: 1.1 } : { scale: 1 }}
-          transition={{ duration: 0.3 }}
+          style={{ color: itemColor }}
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={inView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
+          transition={{ 
+            duration: 0.5,
+            delay: staggerDelay + 0.2
+          }}
         >
-          {item.year}
+          {inView ? <Counter from={yearNum - 50} to={yearNum} duration={0.8} /> : yearNum}
         </motion.span>
-        <h4>{item.title}</h4>
-        <p>{item.description}</p>
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
+          transition={{ 
+            duration: 0.5,
+            delay: staggerDelay + 0.3
+          }}
+        >
+          <h4>{item.title}</h4>
+          <p>{item.description}</p>
+        </motion.div>
       </div>
       <motion.div 
         className="timeline-marker"
-        animate={inView ? { scale: 1, boxShadow: '0 0 0 8px rgba(196, 30, 58, 0.1)' } : { scale: 0.6 }}
-        transition={{ duration: 0.4 }}
+        style={{ 
+          backgroundColor: itemColor,
+          boxShadow: `0 0 0 4px white, 0 0 0 8px ${itemColor}`
+        }}
+        initial={{ scale: 0 }}
+        animate={inView ? { scale: 1 } : { scale: 0 }}
+        transition={{ 
+          duration: 0.4,
+          delay: staggerDelay + 0.15
+        }}
+        whileHover={{ scale: 1.3, boxShadow: `0 0 0 4px white, 0 0 0 12px ${itemColor}40` }}
       ></motion.div>
       <motion.div
         className="timeline-connector"
         initial={{ scaleY: 0 }}
         animate={inView ? { scaleY: 1 } : { scaleY: 0 }}
-        transition={{ duration: 0.6, delay: 0.2 }}
+        transition={{ duration: 0.6, delay: staggerDelay + 0.1 }}
       ></motion.div>
     </motion.div>
   );
@@ -47,6 +105,8 @@ const TimelineItem = ({ item, index }) => {
 
 const Story = () => {
   const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: false });
+  const { t, language } = useLanguage();
+  const isFrench = language === 'fr';
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -61,6 +121,21 @@ const Story = () => {
     visible: { opacity: 1, x: 0, transition: { duration: 0.6 } }
   };
 
+  const missionTitle = isFrench ? missionVision.mission.title_fr || missionVision.mission.title : missionVision.mission.title;
+  const missionDescription = isFrench ? missionVision.mission.description_fr || missionVision.mission.description : missionVision.mission.description;
+  const visionTitle = isFrench ? missionVision.vision.title_fr || missionVision.vision.title : missionVision.vision.title;
+  const visionDescription = isFrench ? missionVision.vision.description_fr || missionVision.vision.description : missionVision.vision.description;
+  const localizedValues = missionVision.values.map(value => ({
+    ...value,
+    title: isFrench ? value.title_fr || value.title : value.title,
+    description: isFrench ? value.description_fr || value.description : value.description
+  }));
+  const localizedTimeline = timeline.map(item => ({
+    ...item,
+    title: isFrench ? item.title_fr || item.title : item.title,
+    description: isFrench ? item.description_fr || item.description : item.description
+  }));
+
   return (
     <section id="story" className="story-section" ref={ref}>
       <div className="container">
@@ -74,17 +149,17 @@ const Story = () => {
           <div className="mission-card">
             <h3>
               <i className="fas fa-bullseye"></i>
-              {missionVision.mission.title}
+              {missionTitle}
             </h3>
-            <p>{missionVision.mission.description}</p>
+            <p>{missionDescription}</p>
           </div>
 
           <div className="vision-card">
             <h3>
               <i className="fas fa-telescope"></i>
-              {missionVision.vision.title}
+              {visionTitle}
             </h3>
-            <p>{missionVision.vision.description}</p>
+            <p>{visionDescription}</p>
           </div>
         </motion.div>
 
@@ -100,11 +175,11 @@ const Story = () => {
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
           >
-            Our Core Values
+            {t('our_core_values')}
           </motion.h2>
 
           <motion.div className="values-grid" variants={containerVariants}>
-            {missionVision.values.map((value, index) => (
+            {localizedValues.map((value, index) => (
               <motion.div
                 key={index}
                 className="value-card"
@@ -128,11 +203,11 @@ const Story = () => {
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
           >
-            Our Journey
+            {t('our_journey')}
           </motion.h2>
           <div className="timeline">
-            {timeline.map((item, index) => (
-              <TimelineItem key={index} item={item} index={index} />
+            {localizedTimeline.map((item, index) => (
+              <TimelineItem key={index} item={item} index={index} totalItems={timeline.length} />
             ))}
           </div>
         </div>

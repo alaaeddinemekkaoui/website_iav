@@ -10,6 +10,7 @@
       "id": 2,
       "label": "IAV HASSAN II",
       "href": "#",
+      "description": "Découvrez l'institution, son histoire, sa mission et son organisation",
       "submenu": [
         {
           "id": 2.1,
@@ -37,6 +38,7 @@
       "id": 3,
       "label": "Etudiants",
       "href": "#",
+      "description": "Services, bourses et opportunités pour les étudiants de l'IAV",
       "submenu": [
         {
           "id": 3.1,
@@ -59,6 +61,7 @@
       "id": 4,
       "label": "Formation",
       "href": "#",
+      "description": "Parcours académiques et programmes de formation proposés",
       "submenu": [
         {
           "id": 4.1,
@@ -96,6 +99,7 @@
       "id": 5,
       "label": "Recherche",
       "href": "#",
+      "description": "Projets de recherche et innovations de l'institution",
       "submenu": [
         {
           "id": 5.1,

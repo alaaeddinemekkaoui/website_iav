@@ -3,52 +3,68 @@
     {
       "id": 1,
       "label": "Staff Members",
+      "label_fr": "Membres du personnel",
       "value": 85,
-      "description": "Dedicated academic and administrative staff"
+      "description": "Dedicated academic and administrative staff",
+      "description_fr": "Équipe académique et administrative dédiée"
     },
     {
       "id": 2,
       "label": "Research Projects",
+      "label_fr": "Projets de recherche",
       "value": 180,
-      "description": "Active research initiatives and studies"
+      "description": "Active research initiatives and studies",
+      "description_fr": "Initiatives et études de recherche actives"
     },
     {
       "id": 3,
       "label": "Student Population",
+      "label_fr": "Population estudiantine",
       "value": 2100,
-      "description": "Including undergraduate and postgraduate"
+      "description": "Including undergraduate and postgraduate",
+      "description_fr": "Incluant les étudiants de licence et de master"
     },
     {
       "id": 4,
       "label": "International Partners",
+      "label_fr": "Partenaires internationaux",
       "value": 45,
-      "description": "Collaborating institutions worldwide"
+      "description": "Collaborating institutions worldwide",
+      "description_fr": "Institutions collaboratrices à travers le monde"
     }
   ],
   "recognitions": [
     {
       "id": 1,
       "title": "Founded",
+      "title_fr": "Fondation",
       "year": 1965,
-      "description": "Established as Morocco's premier agricultural institution"
+      "description": "Established as Morocco's premier agricultural institution",
+      "description_fr": "Fondée comme première institution agricole du Maroc"
     },
     {
       "id": 2,
       "title": "Regional Leadership",
+      "title_fr": "Leadership régional",
       "year": 2015,
-      "description": "Recognized as leading agricultural research center in North Africa"
+      "description": "Recognized as leading agricultural research center in North Africa",
+      "description_fr": "Reconnu comme centre de recherche agricole de référence en Afrique du Nord"
     },
     {
       "id": 3,
       "title": "International Accreditation",
+      "title_fr": "Accréditation internationale",
       "year": 2020,
-      "description": "ISO certified for quality management and education standards"
+      "description": "ISO certified for quality management and education standards",
+      "description_fr": "Certification ISO pour la gestion de la qualité et les standards éducatifs"
     },
     {
       "id": 4,
       "title": "Global Recognition",
+      "title_fr": "Reconnaissance mondiale",
       "year": 2025,
-      "description": "World ranking among top agricultural universities"
+      "description": "World ranking among top agricultural universities",
+      "description_fr": "Classée parmi les meilleures universités agricoles au monde"
     }
   ]
 }

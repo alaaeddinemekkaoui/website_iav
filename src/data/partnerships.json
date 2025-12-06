@@ -1,0 +1,163 @@
+{
+  "national": [
+    {
+      "id": 1,
+      "name": "Ministry of Agriculture",
+      "name_fr": "Ministère de l’Agriculture",
+      "shortName": "MAG",
+      "logo": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=200&h=200&fit=crop",
+      "description": "Government ministry overseeing agricultural policies and development",
+      "description_fr": "Ministère chargé des politiques et du développement agricoles",
+      "collaboration": "Policy coordination and national research initiatives",
+      "collaboration_fr": "Coordination des politiques et initiatives nationales de recherche"
+    },
+    {
+      "id": 2,
+      "name": "Hassan II Agronomy Institute",
+      "name_fr": "Institut Agronomique Hassan II",
+      "shortName": "IAV",
+      "logo": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=200&h=200&fit=crop",
+      "description": "Partner agricultural research institution in Morocco",
+      "description_fr": "Institution partenaire de recherche agricole au Maroc",
+      "collaboration": "Joint research projects and student programs",
+      "collaboration_fr": "Projets de recherche conjoints et programmes étudiants"
+    },
+    {
+      "id": 3,
+      "name": "Moroccan Veterinary Association",
+      "name_fr": "Association marocaine des vétérinaires",
+      "shortName": "AMV",
+      "logo": "https://images.unsplash.com/photo-1576091160550-112173f7f869?w=200&h=200&fit=crop",
+      "description": "Professional veterinary association in Morocco",
+      "description_fr": "Association professionnelle vétérinaire au Maroc",
+      "collaboration": "Professional development and clinical excellence programs",
+      "collaboration_fr": "Programmes de développement professionnel et d’excellence clinique"
+    },
+    {
+      "id": 4,
+      "name": "Higher Council for Education Planning",
+      "name_fr": "Conseil supérieur de planification de l’éducation",
+      "shortName": "CSEFP",
+      "logo": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=200&h=200&fit=crop",
+      "description": "Government body for education policy and strategic planning",
+      "description_fr": "Organisme public chargé des politiques éducatives et de la planification stratégique",
+      "collaboration": "Educational accreditation and curriculum development",
+      "collaboration_fr": "Accréditation et développement des curricula"
+    }
+  ],
+  "international": [
+    {
+      "id": 5,
+      "name": "Food and Agriculture Organization",
+      "name_fr": "Organisation des Nations Unies pour l’alimentation et l’agriculture",
+      "shortName": "FAO",
+      "logo": "https://www.fao.org/typo3conf/ext/fao_theme/Resources/Public/img/logo-en.svg",
+      "description": "United Nations agency leading efforts to defeat hunger and improve nutrition and food security",
+      "description_fr": "Agence des Nations Unies luttant contre la faim et améliorant la nutrition et la sécurité alimentaire",
+      "collaboration": "Joint research programs and capacity building initiatives",
+      "collaboration_fr": "Programmes de recherche conjoints et renforcement des capacités"
+    },
+    {
+      "id": 6,
+      "name": "CGIAR",
+      "shortName": "CGIAR",
+      "logo": "https://cgiar.org/wp-content/uploads/2022/05/cgiar-logo.svg",
+      "description": "Global agricultural research partnership dedicated to transforming food systems",
+      "description_fr": "Partenariat mondial de recherche agricole dédié à la transformation des systèmes alimentaires",
+      "collaboration": "Collaborative research in sustainable agriculture and climate adaptation",
+      "collaboration_fr": "Recherche collaborative en agriculture durable et adaptation climatique"
+    },
+    {
+      "id": 7,
+      "name": "World Bank",
+      "name_fr": "Banque mondiale",
+      "shortName": "World Bank",
+      "logo": "https://www.worldbank.org/content/dam/wbr/logo/logo-en.svg",
+      "description": "International financial institution providing loans and grants for development projects",
+      "description_fr": "Institution financière internationale offrant prêts et subventions pour les projets de développement",
+      "collaboration": "Agricultural development projects and rural financing initiatives",
+      "collaboration_fr": "Projets de développement agricole et initiatives de financement rural"
+    },
+    {
+      "id": 8,
+      "name": "European Commission - Horizon Europe",
+      "name_fr": "Commission européenne - Horizon Europe",
+      "shortName": "Horizon Europe",
+      "logo": "https://ec.europa.eu/info/sites/default/files/about_the_european_commission/eu_budget/mff_2021-2027/1_en_act_part1_v12.svg",
+      "description": "EU's key funding programme for research and innovation across Europe",
+      "description_fr": "Programme-clé de financement de la recherche et de l’innovation de l’UE",
+      "collaboration": "Research projects in sustainable agriculture and environmental innovation",
+      "collaboration_fr": "Projets de recherche en agriculture durable et innovation environnementale"
+    },
+    {
+      "id": 9,
+      "name": "African Union",
+      "name_fr": "Union africaine",
+      "shortName": "African Union",
+      "logo": "https://au.int/sites/default/files/logo.png",
+      "description": "Continental organization comprising all 55 African Union member states",
+      "description_fr": "Organisation continentale regroupant les 55 États membres de l’Union africaine",
+      "collaboration": "Pan-African agricultural development initiatives and policy harmonization",
+      "collaboration_fr": "Initiatives panafricaines de développement agricole et harmonisation des politiques"
+    },
+    {
+      "id": 10,
+      "name": "Global Green Growth Institute",
+      "name_fr": "Institut mondial pour la croissance verte",
+      "shortName": "GGGI",
+      "logo": "https://gggi.org/wp-content/uploads/2019/02/GGGI-logo-RGB.png",
+      "description": "International organization dedicated to promoting sustainable economic growth",
+      "description_fr": "Organisation internationale dédiée à la promotion d’une croissance économique durable",
+      "collaboration": "Green agriculture and climate-smart practices implementation",
+      "collaboration_fr": "Mise en œuvre d’agriculture verte et de pratiques climato-intelligentes"
+    },
+    {
+      "id": 11,
+      "name": "Wageningen University & Research",
+      "name_fr": "Wageningen University & Research",
+      "shortName": "Wageningen",
+      "logo": "https://www.wur.nl/upload/d924349b-e685-4af7-98b1-e9326d6bc0b8_WUR_logo_EN_RGB.png",
+      "description": "Leading international university for life sciences and agriculture research",
+      "description_fr": "Université internationale de premier plan en sciences du vivant et recherche agricole",
+      "collaboration": "Student exchange programs and joint research initiatives",
+      "collaboration_fr": "Programmes d’échange étudiant et initiatives de recherche conjointes"
+    },
+    {
+      "id": 12,
+      "name": "International Center for Agricultural Research in Dry Areas",
+      "name_fr": "Centre international de recherche agricole en zones arides",
+      "shortName": "ICARDA",
+      "logo": "https://www.icarda.org/sites/default/files/logo.png",
+      "description": "Non-profit research organization conducting research in dry areas",
+      "description_fr": "Organisation de recherche à but non lucratif travaillant sur les zones arides",
+      "collaboration": "Research on drought-resistant crops and water management",
+      "collaboration_fr": "Recherche sur les cultures résistantes à la sécheresse et la gestion de l’eau"
+    }
+  ],
+  "collaborationInfo": {
+    "title": "Strategic Partnerships",
+    "title_fr": "Partenariats stratégiques",
+    "description": "IAV Hassan II collaborates with leading national and international organizations, universities, and research institutions to advance agricultural science, food security, and environmental sustainability across Africa and globally.",
+    "description_fr": "L’IAV Hassan II collabore avec des organisations, universités et instituts de recherche nationaux et internationaux pour faire progresser les sciences agricoles, la sécurité alimentaire et la durabilité environnementale en Afrique et dans le monde.",
+    "benefits": [
+      {
+        "title": "Knowledge Exchange",
+        "title_fr": "Échange de connaissances",
+        "description": "Access to latest research findings, methodologies, and best practices from national and international partners"
+        ,"description_fr": "Accès aux dernières recherches, méthodologies et meilleures pratiques de nos partenaires nationaux et internationaux"
+      },
+      {
+        "title": "Joint Research",
+        "title_fr": "Recherche conjointe",
+        "description": "Collaborative research projects addressing critical challenges in agriculture and sustainable development"
+        ,"description_fr": "Projets de recherche collaboratifs pour relever les défis majeurs de l’agriculture et du développement durable"
+      },
+      {
+        "title": "Student Mobility",
+        "title_fr": "Mobilité étudiante",
+        "description": "Exchange programs and international internship opportunities for students to gain global experience"
+        ,"description_fr": "Programmes d’échange et stages internationaux offrant une expérience globale aux étudiants"
+      }
+    ]
+  }
+}

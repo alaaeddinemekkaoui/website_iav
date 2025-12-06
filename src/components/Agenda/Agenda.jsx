@@ -1,29 +1,40 @@
 import React, { useState, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import { useLanguage } from '../../context/LanguageContext';
 import eventsData from '../../data/events.json';
 import './Agenda.css';
 
 const Agenda = () => {
   const [filter, setFilter] = useState('all');
   const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: true });
+  const { t, language } = useLanguage();
+  const locale = language === 'fr' ? 'fr-FR' : 'en-US';
+
+  const localizedEvents = useMemo(() => eventsData.map(event => ({
+    ...event,
+    title: language === 'fr' ? event.title_fr || event.title : event.title,
+    description: language === 'fr' ? event.description_fr || event.description : event.description,
+    location: language === 'fr' ? event.location_fr || event.location : event.location,
+  })), [language]);
 
   const categories = ['all', 'seminar', 'workshop', 'conference'];
 
   // Get the closest upcoming event
   const closestEvent = useMemo(() => {
     const now = new Date();
-    const events = eventsData.map(event => ({
+    const events = localizedEvents.map(event => ({
       ...event,
       dateObj: new Date(event.date)
     }));
     const future = events.filter(e => e.dateObj >= now);
     return future.length > 0 ? future.sort((a, b) => a.dateObj - b.dateObj)[0] : events[0];
-  }, []);
+  }, [localizedEvents]);
 
   const filteredEvents = filter === 'all'
-    ? eventsData
-    : eventsData.filter(event => event.category === filter);
+    ? localizedEvents
+    : localizedEvents.filter(event => event.category === filter);
 
   return (
     <section id="agenda" className="agenda-section" ref={ref}>
@@ -34,8 +45,8 @@ const Agenda = () => {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
         >
-          <h2>Upcoming Events</h2>
-          <p>Discover our exciting agenda of seminars, workshops, and conferences</p>
+          <h2>{t('agenda_title')}</h2>
+          <p>{t('agenda_subtitle')}</p>
         </motion.div>
 
         {/* Featured Event - Closest Upcoming */}
@@ -61,7 +72,7 @@ const Agenda = () => {
               <div className="featured-event-details">
                 <div className="upcoming-label">
                   <i className="fas fa-star"></i>
-                  Upcoming Event
+                  {t('agenda_upcoming_label')}
                 </div>
                 
                 <h3 className="featured-event-title">{closestEvent.title}</h3>
@@ -69,7 +80,7 @@ const Agenda = () => {
                 <div className="event-meta-info">
                   <div className="meta-item">
                     <i className="fas fa-calendar-alt"></i>
-                    <span>{new Date(closestEvent.date).toLocaleDateString('en-US', {
+                    <span>{new Date(closestEvent.date).toLocaleDateString(locale, {
                       month: 'long',
                       day: 'numeric',
                       year: 'numeric'
@@ -87,10 +98,10 @@ const Agenda = () => {
 
                 <p className="event-description">{closestEvent.description}</p>
 
-                <button className="event-cta-button">
-                  Learn More
+                <Link to="/events" className="event-cta-button">
+                  {t('agenda_learn_more')}
                   <i className="fas fa-arrow-right"></i>
-                </button>
+                </Link>
               </div>
             </div>
           </motion.div>
@@ -103,7 +114,7 @@ const Agenda = () => {
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          <h4>Browse All Events</h4>
+          <h4>{t('agenda_browse_all')}</h4>
           <div className="filter-buttons-group">
             {categories.map((category) => (
               <button
@@ -111,7 +122,7 @@ const Agenda = () => {
                 className={`filter-btn ${filter === category ? 'active' : ''}`}
                 onClick={() => setFilter(category)}
               >
-                {category.charAt(0).toUpperCase() + category.slice(1)}
+                {t(`category_${category}`)}
               </button>
             ))}
           </div>
@@ -135,12 +146,12 @@ const Agenda = () => {
             >
               <div className="event-card-image">
                 <img src={event.image} alt={event.title} />
-                <span className="event-category">{event.category}</span>
+                <span className="event-category">{t(`category_${event.category}`)}</span>
               </div>
               <div className="event-card-content">
                 <h4>{event.title}</h4>
                 <div className="event-card-meta">
-                  <span><i className="fas fa-calendar"></i> {new Date(event.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</span>
+                  <span><i className="fas fa-calendar"></i> {new Date(event.date).toLocaleDateString(locale, { month: 'short', day: 'numeric' })}</span>
                   <span><i className="fas fa-clock"></i> {event.time}</span>
                   <span><i className="fas fa-map-pin"></i> {event.location}</span>
                 </div>

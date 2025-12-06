@@ -1,11 +1,29 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import { useLanguage } from '../../context/LanguageContext';
 import domainsData from '../../data/domains-with-people.json';
 import './Domains.css';
 
 const DomainCard = ({ domain, index }) => {
   const { ref, inView } = useInView({ threshold: 0.3, triggerOnce: false });
+  const [hoverColor, setHoverColor] = useState(domain.color);
+  const { t, language } = useLanguage();
+  const isFrench = language === 'fr';
+
+  const localizedTitle = isFrench ? domain.title_fr || domain.title : domain.title;
+  const localizedDescription = isFrench ? domain.description_fr || domain.description : domain.description;
+  const localizedPrograms = isFrench ? domain.programs_fr || domain.programs : domain.programs;
+
+  const handleHover = () => {
+    const colors = ['#c41e3a', '#2d7a2d']; // Red and Green
+    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+    setHoverColor(randomColor);
+  };
+
+  const handleHoverEnd = () => {
+    setHoverColor(domain.color);
+  };
 
   return (
     <motion.div
@@ -14,11 +32,14 @@ const DomainCard = ({ domain, index }) => {
       className={`domain-full-page ${inView ? 'in-view' : ''}`}
       style={{ 
         backgroundColor: domain.color ? `${domain.color}15` : 'transparent',
-        borderLeftColor: domain.color
+        borderLeftColor: hoverColor,
+        transition: 'border-left-color 0.3s ease'
       }}
       initial={{ opacity: 0 }}
       animate={inView ? { opacity: 1 } : {}}
       transition={{ duration: 0.8 }}
+      onHoverStart={handleHover}
+      onHoverEnd={handleHoverEnd}
     >
       <div className="domain-page-container">
         {/* Left Side - Image */}
@@ -31,12 +52,18 @@ const DomainCard = ({ domain, index }) => {
           >
             <img 
               src={domain.image} 
-              alt={domain.title}
+              alt={localizedTitle}
               className="domain-image"
             />
-            <div className="image-badge" style={{ backgroundColor: domain.color }}>
+            <motion.div 
+              className="image-badge" 
+              style={{ 
+                backgroundColor: hoverColor,
+                transition: 'background-color 0.3s ease'
+              }}
+            >
               <i className={`fas ${domain.icon}`}></i>
-            </div>
+            </motion.div>
           </motion.div>
         </div>
 
@@ -50,26 +77,27 @@ const DomainCard = ({ domain, index }) => {
           >
             {/* Domain Title */}
             <div className="domain-header">
-              <h2 style={{ color: domain.color }}>{domain.title}</h2>
-              <div className="domain-divider" style={{ backgroundColor: domain.color }}></div>
+              <h2 style={{ color: hoverColor, transition: 'color 0.3s ease' }}>{localizedTitle}</h2>
+              <div className="domain-divider" style={{ backgroundColor: hoverColor, transition: 'background-color 0.3s ease' }}></div>
             </div>
 
             {/* Description */}
             <div className="domain-description">
-              <p>{domain.description}</p>
+              <p>{localizedDescription}</p>
             </div>
 
             {/* Programs */}
             <div className="programs-section">
-              <h4>Academic Programs</h4>
+              <h4>{t('domains_programs_title')}</h4>
               <div className="programs-list">
-                {domain.programs.map((program, idx) => (
+                {localizedPrograms.map((program, idx) => (
                   <motion.span
                     key={idx}
                     className="program-badge"
                     style={{ 
-                      borderColor: domain.color,
-                      color: domain.color
+                      borderColor: hoverColor,
+                      color: hoverColor,
+                      transition: 'all 0.3s ease'
                     }}
                     initial={{ opacity: 0, y: 10 }}
                     animate={inView ? { opacity: 1, y: 0 } : {}}
