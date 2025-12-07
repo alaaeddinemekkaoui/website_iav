@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/website_iav/static/css/main.cfa3cb8c.css",
+    "main.js": "/website_iav/static/js/main.5ace6c6d.js",
+    "index.html": "/website_iav/index.html",
+    "main.cfa3cb8c.css.map": "/website_iav/static/css/main.cfa3cb8c.css.map",
+    "main.5ace6c6d.js.map": "/website_iav/static/js/main.5ace6c6d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cfa3cb8c.css",
+    "static/js/main.5ace6c6d.js"
+  ]
+}
