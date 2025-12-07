@@ -52,7 +52,7 @@ const Footer = () => {
             {/* About */}
             <motion.div className="footer-section" variants={itemVariants}>
               <div className="footer-logo">
-                <img src="https://lh4.googleusercontent.com/proxy/TVTkCD1uQoMcRQfp6KtHkxXNw-S8trYdrib3xrswsIXcHu4Q-4-IaHAqoOiUVDSUtn2VGp32X3XYHw" alt="IAV Logo" className="footer-logo-img" />
+                <img src={`${process.env.PUBLIC_URL}/assets/images/iav_1.png`} alt="IAV Logo" className="footer-logo-img" />
                 <span>IAV Hassan II</span>
               </div>
               <p>

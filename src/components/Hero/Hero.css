@@ -9,7 +9,8 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  margin-top: 60px;
+  margin-top: 0;
+  padding-top: 0;
 }
 
 /* Background Slides */

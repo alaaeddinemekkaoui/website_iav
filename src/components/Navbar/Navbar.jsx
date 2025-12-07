@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext';
 import navData from '../../data/navbar.json';
 import './Navbar.css';
@@ -9,6 +9,8 @@ const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
   const { language, setLanguageTo, t } = useLanguage();
+  const location = useLocation();
+  const isHomePage = location.pathname === '/';
 
   useEffect(() => {
     const handleScroll = () => {
@@ -77,11 +79,11 @@ const Navbar = () => {
   };
 
   return (
-    <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
+    <nav className={`navbar ${isScrolled ? 'scrolled' : ''} ${isHomePage ? 'home-page' : ''}`}>
       <div className="nav-container">
         <Link to="/" className="nav-logo" onClick={closeMobileMenu}>
-          <img src="https://lh4.googleusercontent.com/proxy/TVTkCD1uQoMcRQfp6KtHkxXNw-S8trYdrib3xrswsIXcHu4Q-4-IaHAqoOiUVDSUtn2VGp32X3XYHw" alt="IAV Hassan II Logo" className="logo-image" />
-          <span>IAV Hassan II</span>
+          <img src={`${process.env.PUBLIC_URL}/assets/images/iav.png`} alt="IAV Hassan II Logo" className="logo-image" />
+          
         </Link>
 
         {/* Desktop Navigation */}

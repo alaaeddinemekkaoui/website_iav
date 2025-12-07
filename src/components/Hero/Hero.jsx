@@ -129,10 +129,6 @@ const Hero = () => {
         ))}
       </div>
 
-      {/* Scroll Indicator */}
-      <div className="scroll-indicator">
-        <i className="fas fa-chevron-down"></i>
-      </div>
     </div>
   );
 };

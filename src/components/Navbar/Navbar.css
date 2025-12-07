@@ -20,6 +20,15 @@
   backdrop-filter: none;
 }
 
+.navbar.scrolled .nav-container {
+  padding: 0.5rem 40px;
+}
+
+/* Larger padding on home page before scrolling */
+.navbar.home-page:not(.scrolled) .nav-container {
+  padding: 1rem 40px;
+}
+
 /* Text colors when scrolled */
 .navbar.scrolled .nav-link,
 .navbar.scrolled .dropdown-toggle,
@@ -49,7 +58,7 @@
   max-width: 100%;
   width: 100%;
   margin: 0;
-  padding: 0.8rem 40px;
+  padding: 1rem 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -75,9 +84,21 @@
 }
 
 .logo-image {
-  height: 40px;
+  height: 55px;
   width: auto;
   object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+/* Large logo only on home page before scrolling */
+.navbar.home-page:not(.scrolled) .logo-image {
+  height: 100px;
+}
+
+/* Small logo when scrolled or on other pages */
+.navbar.scrolled .logo-image,
+.navbar:not(.home-page) .logo-image {
+  height: 55px;
 }
 
 .nav-logo span {
@@ -121,10 +142,18 @@
   height: 100%;
 }
 
-.nav-link:hover {
+/* Odd items hover - Red */
+.nav-item:nth-child(odd) .nav-link:hover {
   background: rgba(196, 30, 58, 0.1);
   border-bottom-color: #c41e3a;
   color: #c41e3a;
+}
+
+/* Even items hover - Green */
+.nav-item:nth-child(even) .nav-link:hover {
+  background: rgba(45, 122, 45, 0.1);
+  border-bottom-color: #2d7a2d;
+  color: #2d7a2d;
 }
 
 /* Dropdown Styles */
@@ -149,15 +178,23 @@
   border-bottom: 3px solid transparent;
 }
 
-.dropdown-toggle:hover {
+/* Odd dropdown items - Red */
+.nav-item:nth-child(odd) .dropdown-toggle:hover {
   background: rgba(196, 30, 58, 0.1);
   border-bottom-color: #c41e3a;
   color: #c41e3a;
 }
 
+/* Even dropdown items - Green */
+.nav-item:nth-child(even) .dropdown-toggle:hover {
+  background: rgba(45, 122, 45, 0.1);
+  border-bottom-color: #2d7a2d;
+  color: #2d7a2d;
+}
+
 .dropdown-menu {
   position: fixed;
-  top: 60px;
+  top: 75px;
   left: 0;
   right: 0;
   width: 100%;
@@ -169,7 +206,7 @@
   opacity: 0;
   visibility: hidden;
   transform: translateY(-10px);
-  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  transition: all 0.3s ease;
   z-index: 1001;
   display: grid;
   grid-template-columns: 280px 1fr;
@@ -177,7 +214,13 @@
   pointer-events: none;
 }
 
-.nav-dropdown:hover .dropdown-menu {
+/* Adjust dropdown position on home page before scrolling */
+.navbar.home-page:not(.scrolled) .dropdown-menu {
+  top: 120px;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.dropdown-menu:hover {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
@@ -189,23 +232,20 @@
   height: 100%;
 }
 
-.nav-dropdown::after {
+.nav-dropdown::before {
   content: '';
-  position: fixed;
-  top: 60px;
+  position: absolute;
+  top: 100%;
   left: 0;
   right: 0;
-  height: 350px;
+  height: 20px;
   background: transparent;
-  z-index: 1000;
-  pointer-events: none;
-  opacity: 0;
-  visibility: hidden;
+  z-index: 1002;
 }
 
-.nav-dropdown:hover::after {
-  visibility: visible;
-  pointer-events: auto;
+/* Larger bridge for big navbar on home page */
+.navbar.home-page:not(.scrolled) .nav-dropdown::before {
+  height: 65px;
 }
 
 /* Dropdown Left Sidebar */
@@ -259,9 +299,17 @@
   position: relative;
 }
 
-.dropdown-item:hover {
+/* Odd dropdown items - Red */
+.dropdown-item:nth-child(odd):hover {
   background: transparent;
   color: #c41e3a;
+  padding-left: 0;
+}
+
+/* Even dropdown items - Green */
+.dropdown-item:nth-child(even):hover {
+  background: transparent;
+  color: #2d7a2d;
   padding-left: 0;
 }
 
@@ -454,12 +502,27 @@
   border-radius: 0 0 6px 6px;
 }
 
-.language-option:hover {
+/* French (Français) - Green on hover */
+.language-option:first-child:hover {
+  background: rgba(45, 122, 45, 0.1);
+  color: #2d7a2d;
+}
+
+/* English - Red on hover */
+.language-option:last-child:hover {
   background: rgba(196, 30, 58, 0.1);
   color: #c41e3a;
 }
 
-.language-option.active {
+/* Active state - French in green */
+.language-option:first-child.active {
+  background: rgba(45, 122, 45, 0.2);
+  color: #2d7a2d;
+  font-weight: 700;
+}
+
+/* Active state - English in red */
+.language-option:last-child.active {
   background: rgba(196, 30, 58, 0.2);
   color: #c41e3a;
   font-weight: 700;
