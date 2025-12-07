@@ -80,7 +80,7 @@ const Navbar = () => {
     <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <Link to="/" className="nav-logo" onClick={closeMobileMenu}>
-          <img src="/assets/iav.png" alt="IAV Hassan II Logo" className="logo-image" />
+          <img src="https://lh4.googleusercontent.com/proxy/TVTkCD1uQoMcRQfp6KtHkxXNw-S8trYdrib3xrswsIXcHu4Q-4-IaHAqoOiUVDSUtn2VGp32X3XYHw" alt="IAV Hassan II Logo" className="logo-image" />
           <span>IAV Hassan II</span>
         </Link>
 

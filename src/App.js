@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import './styles/global.css';
 
 // Context
@@ -87,6 +87,8 @@ function App() {
             <Route path="/ethics-requests" element={<SimplePage title="Éthique - Dépôt et examen des demandes" body="Coming soon..." />} />
             <Route path="/ethics-monitoring" element={<SimplePage title="Éthique - Suivi des projets" body="Coming soon..." />} />
             <Route path="/ethics-forms" element={<SimplePage title="Éthique - Formulaires et ressources en ligne" body="Coming soon..." />} />
+            {/* Catch-all redirect to home */}
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
         <Footer />
