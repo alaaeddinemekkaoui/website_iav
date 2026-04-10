@@ -281,7 +281,8 @@
 @media (max-width: 768px) {
   .hero-section {
     height: 80vh;
-    margin-top: 50px;
+    min-height: 480px;
+    margin-top: 68px;
   }
 
   .hero-title {
@@ -289,8 +290,24 @@
     margin-bottom: 0.5rem;
   }
 
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    justify-content: center;
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+  }
+
   .slider-indicators {
-    bottom: 60px;
+    bottom: 20px;
     gap: 0.5rem;
   }
 
@@ -304,34 +321,56 @@
   }
 
   .scroll-indicator {
-    bottom: 30px;
+    bottom: 55px;
     font-size: 0.9rem;
   }
 
   .scroll-indicator i {
     font-size: 1.2rem;
   }
+}
 
-  .hero-subtitle {
-    font-size: 1rem;
-    margin-bottom: 2rem;
+@media (max-width: 480px) {
+  .hero-section {
+    height: 75vh;
+    min-height: 420px;
+    margin-top: 62px;
   }
 
-  .hero-buttons {
-    flex-direction: column;
-    align-items: stretch;
+  .hero-title {
+    font-size: 1.6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
   }
 
   .btn {
-    justify-content: center;
-    width: 100%;
+    font-size: 0.95rem;
+    padding: 0.75rem 1.25rem;
   }
 
   .slider-indicators {
-    bottom: 20px;
+    bottom: 14px;
+    gap: 0.4rem;
+  }
+
+  .indicator {
+    width: 10px;
+    height: 10px;
+  }
+
+  .indicator.active {
+    width: 20px;
   }
 
   .scroll-indicator {
-    bottom: 60px;
+    bottom: 48px;
+    font-size: 0.8rem;
+  }
+
+  .scroll-indicator i {
+    font-size: 1rem;
   }
 }
