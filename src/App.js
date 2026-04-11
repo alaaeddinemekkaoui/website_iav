@@ -30,9 +30,9 @@ const Home = () => (
 );
 
 const SimplePage = ({ title, body }) => (
-  <div style={{ minHeight: '100vh', paddingTop: '80px', paddingBottom: '80px', maxWidth: '1200px', margin: '0 auto', padding: '80px 20px' }}>
-    <h1 style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>{title}</h1>
-    <p style={{ fontSize: '1.1rem', lineHeight: 1.6 }}>{body || 'Coming soon...'}</p>
+  <div className="simple-page">
+    <h1>{title}</h1>
+    <p>{body || 'Coming soon...'}</p>
   </div>
 );
 
